@@ -17,6 +17,7 @@ I'm an early-career engineer with a strong focus on **Physical Design (PD)** and
 
 ![Verilog](https://img.shields.io/badge/Verilog-1589C9?style=for-the-badge&logo=verilog&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://shields.io)
 ![Tcl](https://img.shields.io/badge/Tcl-E34F26?style=for-the-badge&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Bash/Shell](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
